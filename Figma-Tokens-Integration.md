@@ -7,7 +7,7 @@ Next.js Starter includes integration of [Tokens Studio for Figma](https://www.fi
 Figma design tokens are transformed into JSON output through GitHub actions with the help of [Figma Tokens Sync](https://www.antforfigma.com/figma-tokens-sync) or can also be converted locally, see instructions below:
 
 1. Add the dependency: `npm install figma-tokens-transformer --save-dev`
-2. Create the configuration file using CLI: `npx figma-tokens-transformer configure`
+2. Create the configuration file using CLI: `npx figma-tokens-transformer configure` at the root of your project
     1. Enter the serial key (you will find it in your receipt after purchase)
     2. Enter your email address if prompted (the one you’ve used to purchase the Figma Tokens Sync)
     3. Select version 5.
