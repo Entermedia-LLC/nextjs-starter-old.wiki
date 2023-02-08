@@ -24,7 +24,7 @@ Figma design tokens are transformed into JSON output through GitHub actions with
 1. Initiate the creation of configuration files by running the command "npx figma-tokens-transformer configure" in the root directory of your project.
 2. Enter the required details, including the serial key (found in your purchase receipt) and email address (used for the Figma Tokens Sync purchase), when prompted.
 3. Set version 5 and specify the source JSON file (e.g. "figma/tokens.json") and target directory (e.g. "figma/").
-  * After completing this step, two files will be generated in the root of your project: tokens-transformer.secret.json, which contains your secret keys, and tokens-transformer.config.json, which holds other important metadata.
+>   * After completing this step, two files will be generated in the root of your project: tokens-transformer.secret.json, which contains your secret keys, and tokens-transformer.config.json, which holds other important metadata.
 4. Add the line "tokens-transformer.secret.json" to your ".gitignore" file to keep your secret keys secure and only accessible on your local machine.
 5. Transform your token file by running "npx figma-tokens-transformer transform" at the root of your project. This will convert the single token.json into multiple files, one for each token set available (e.g. light, dark, etc.).
 
