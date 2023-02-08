@@ -2,7 +2,22 @@ Next.js Starter includes integration of [Tokens Studio for Figma](https://www.fi
 
 **Using the Ant Design system?** We recommend using [Ant Design System for Figma](https://www.antforfigma.com/) for design files which include the standardized, pre-defined design tokens Ant uses. If not using Ant, make sure the tokens you create are compatible with the [Ant Design tokens workflow](https://ant.design/docs/react/customize-theme#advanced).
 
-## Transform Figma Tokens to JSON
+## Transform Figma Tokens to JSON With github actions: 
+1. Open the Tokens-Studio plugin in Figma and navigate to the Sync tab.
+2. Select "GitHub" as the source.
+3. In the "Add New Item" section, provide a name for the plugin UI.
+4. Generate a Personal Access Token from your GitHub repository settings and add it to the appropriate field.
+5. Enter your GitHub repository name (Entermedia-LLC/nextjs-starter) and the default branch (figma-tokens).
+6. Specify the file path for storing your tokens (figma/tokens.json).
+7. Save the credentials and push the changes to GitHub.
+
+
+Note: Do not raise a pull request from the Tokens Studio plugin. The GitHub Actions [workflow](https://github.com/Entermedia-LLC/nextjs-starter/blob/main/.github/workflows/figmatokens.yml) is set up to handle generating the Ant Design specific tokens.
+
+To ensure the transformation works, you need to set up the LICENSE_KEY and LICENSE_EMAIL action secrets for your repository. These secrets can be obtained after purchasing the [Ant Design Figma Tokens plugin](https://www.antforfigma.com/figma-tokens-sync).
+
+
+## Transform Figma Tokens to JSON Locally
 
 Figma design tokens are transformed into JSON output through GitHub actions with the help of [Figma Tokens Sync](https://www.antforfigma.com/figma-tokens-sync) or can also be converted locally, see instructions below:
 
