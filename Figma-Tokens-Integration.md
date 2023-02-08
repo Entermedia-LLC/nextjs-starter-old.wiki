@@ -12,7 +12,7 @@ Next.js Starter includes integration of [Tokens Studio for Figma](https://www.fi
 7. Save the credentials and push the changes to GitHub.
 
 
-Note: Do not raise a pull request from the Tokens Studio plugin. The GitHub Actions [workflow](https://github.com/Entermedia-LLC/nextjs-starter/blob/main/.github/workflows/figmatokens.yml) is set up to handle generating the Ant Design specific tokens.
+Note: Do not raise a pull request from the Tokens Studio plugin. The GitHub Actions [workflow](https://github.com/Entermedia-LLC/nextjs-starter/blob/main/.github/workflows/figmatokens.yml) is set up to handle generating the Ant Design specific tokens and raising a PR against main branch.
 
 To ensure the transformation works, you need to set up the LICENSE_KEY and LICENSE_EMAIL action secrets for your repository. These secrets can be obtained after purchasing the [Ant Design Figma Tokens plugin](https://www.antforfigma.com/figma-tokens-sync).
 
